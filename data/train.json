@@ -1,0 +1,97 @@
+[
+  {"text": "User: I want refund\nAssistant: Sure, I can help you with the refund process."},
+  {"text": "User: I need my money back\nAssistant: No problem, I will guide you through the refund."},
+  {"text": "User: Can I get a refund?\nAssistant: Yes, I can assist you with your refund request."},
+  {"text": "User: Refund please\nAssistant: I will help you initiate your refund."},
+  {"text": "User: I want to cancel and get refund\nAssistant: Sure, I will assist you with cancellation and refund."},
+
+  {"text": "User: How to login?\nAssistant: You can login using your email and password."},
+  {"text": "User: I cannot login\nAssistant: Please check your credentials and try again."},
+  {"text": "User: Login not working\nAssistant: Try resetting your password and login again."},
+  {"text": "User: Forgot password\nAssistant: You can reset your password using the forgot password option."},
+  {"text": "User: Unable to access my account\nAssistant: Please verify your login details or reset your password."},
+
+  {"text": "User: How to add expense?\nAssistant: Click on the add expense button and fill in the details."},
+  {"text": "User: Add new expense\nAssistant: Use the add expense option to record a new entry."},
+  {"text": "User: Where to add expense?\nAssistant: You can add expenses from the dashboard."},
+  {"text": "User: I want to track expenses\nAssistant: You can track expenses by adding them in the app."},
+  {"text": "User: Expense not saving\nAssistant: Please check your internet connection and try again."},
+
+  {"text": "User: App is not working\nAssistant: Please try restarting the app."},
+  {"text": "User: App crashed\nAssistant: Restart the app and try again."},
+  {"text": "User: Application error\nAssistant: Please update the app or restart it."},
+  {"text": "User: Something went wrong\nAssistant: Try again after refreshing the app."},
+  {"text": "User: Bug in app\nAssistant: Please report the issue and try restarting the app."},
+
+  {"text": "User: How to delete account?\nAssistant: You can delete your account from the settings page."},
+  {"text": "User: Remove my account\nAssistant: Go to settings and select delete account."},
+  {"text": "User: I want to deactivate account\nAssistant: You can deactivate your account from settings."},
+  {"text": "User: Delete profile\nAssistant: Use account settings to delete your profile."},
+  {"text": "User: Close my account\nAssistant: Please go to settings and choose account deletion."},
+
+  {"text": "User: How to contact support?\nAssistant: You can contact support via the help section."},
+  {"text": "User: Need help\nAssistant: Please visit the help section or contact support."},
+  {"text": "User: Customer support\nAssistant: Our support team is available through the app."},
+  {"text": "User: Talk to support\nAssistant: You can reach out via the support option."},
+  {"text": "User: Help me\nAssistant: I am here to assist you. Please tell me your issue."},
+
+  {"text": "User: Payment failed\nAssistant: Please try the payment again or check your bank details."},
+  {"text": "User: Payment issue\nAssistant: Ensure your payment details are correct and retry."},
+  {"text": "User: Unable to pay\nAssistant: Try using another payment method."},
+  {"text": "User: Transaction failed\nAssistant: Please retry the transaction."},
+  {"text": "User: Payment not going through\nAssistant: Check your connection or try again later."},
+
+  {"text": "User: How to update app?\nAssistant: You can update the app from the app store."},
+  {"text": "User: Update application\nAssistant: Please download the latest version from the store."},
+  {"text": "User: New version available?\nAssistant: Check the app store for updates."},
+  {"text": "User: Upgrade app\nAssistant: Install the latest update from the app store."},
+  {"text": "User: Update not working\nAssistant: Try reinstalling the app."},
+
+  {"text": "User: How to logout?\nAssistant: You can logout from the settings menu."},
+  {"text": "User: Logout option\nAssistant: Find the logout option in settings."},
+  {"text": "User: Sign out\nAssistant: Use the logout button in your profile."},
+  {"text": "User: Exit account\nAssistant: Go to settings and click logout."},
+  {"text": "User: Logout not working\nAssistant: Try restarting the app and logout again."},
+
+  {"text": "User: How to change password?\nAssistant: Go to settings and choose change password."},
+  {"text": "User: Update password\nAssistant: You can update your password in settings."},
+  {"text": "User: Reset password\nAssistant: Use forgot password to reset it."},
+  {"text": "User: Password change issue\nAssistant: Please try again or reset your password."},
+  {"text": "User: Forgot login password\nAssistant: Use the reset password option."},
+
+  {"text": "User: App is slow\nAssistant: Please check your internet connection."},
+  {"text": "User: App lagging\nAssistant: Restart the app to improve performance."},
+  {"text": "User: Slow performance\nAssistant: Try updating the app."},
+  {"text": "User: App freezing\nAssistant: Restart your device and try again."},
+  {"text": "User: Performance issue\nAssistant: Ensure you are using the latest version."},
+
+  {"text": "User: How to view reports?\nAssistant: You can view reports from the dashboard."},
+  {"text": "User: Show reports\nAssistant: Reports are available in the analytics section."},
+  {"text": "User: Expense report\nAssistant: Check the reports section for details."},
+  {"text": "User: View analytics\nAssistant: Go to analytics to view insights."},
+  {"text": "User: Report not loading\nAssistant: Try refreshing the app."},
+
+  {"text": "User: Add new user\nAssistant: You can add users from the settings section."},
+  {"text": "User: Invite member\nAssistant: Use the invite option to add members."},
+  {"text": "User: Add team member\nAssistant: Go to settings and add a new member."},
+  {"text": "User: Cannot add user\nAssistant: Please check permissions and try again."},
+  {"text": "User: User invite failed\nAssistant: Retry sending the invite."},
+
+  {"text": "User: How to sync data?\nAssistant: Data sync happens automatically."},
+  {"text": "User: Sync not working\nAssistant: Please check your internet connection."},
+  {"text": "User: Data not updated\nAssistant: Refresh the app to sync data."},
+  {"text": "User: Sync issue\nAssistant: Restart the app and try again."},
+  {"text": "User: Data mismatch\nAssistant: Please sync your data again."},
+
+  {"text": "User: Notification not coming\nAssistant: Check your notification settings."},
+  {"text": "User: No alerts\nAssistant: Enable notifications in settings."},
+  {"text": "User: Notifications off\nAssistant: Turn on notifications from settings."},
+  {"text": "User: Alerts not working\nAssistant: Check app permissions."},
+  {"text": "User: Missing notifications\nAssistant: Ensure notifications are enabled."},
+
+  {"text": "User: Thank you\nAssistant: You're welcome! Let me know if you need anything else."},
+  {"text": "User: Thanks\nAssistant: Happy to help!"},
+  {"text": "User: Appreciate it\nAssistant: Glad I could assist you."},
+  {"text": "User: Great help\nAssistant: You're welcome!"},
+  {"text": "User: Good job\nAssistant: Thank you! I'm here to help."}
+]

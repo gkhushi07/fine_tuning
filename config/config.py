@@ -1,0 +1,5 @@
+MODEL_NAME = "gpt2"
+MAX_LENGTH = 128
+BATCH_SIZE = 2
+EPOCHS = 3
+OUTPUT_DIR = "./models"

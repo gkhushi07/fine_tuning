@@ -1,0 +1,10 @@
+[
+  {
+    "text": "I love this movie",
+    "label": 1
+  },
+  {
+    "text": "This was terrible",
+    "label": 0
+  }
+]
